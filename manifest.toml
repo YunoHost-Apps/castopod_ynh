@@ -7,7 +7,7 @@ name = "Castopod"
 description.en = "Hosting platform made for podcasters"
 description.fr = "Plateforme d'hébergement conçue pour les podcasteurs"
 
-version = "1.15.7~ynh1"
+version = "1.15.8~ynh1"
 
 maintainers = ["orhtej2"]
 
@@ -44,8 +44,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://code.castopod.org/-/project/2/uploads/0bd1aecdbc9c91e65a548ed2506bbaad/castopod-1.15.7.zip"
-        sha256 = "108a176fd9f4e5bf823dfe19c59f8372e5f7fcbb6d9aa2681e7a43e8d66ee505"
+        url = "https://code.castopod.org/-/project/2/uploads/9ec7adb8e5005a184548c2ee60ced41e/castopod-1.15.8.zip"
+        sha256 = "bfc8aab78011ecf7b25d03b217a93cebb37bc9792e9e645a7c6450303f98475b"
         autoupdate.strategy = "latest_gitlab_release"
         autoupdate.asset = "Castopod Package \\(zip\\)"
         in_subdir = true
